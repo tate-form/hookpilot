@@ -1,4 +1,4 @@
-// crawler 결과 자동 통합 — 2027-01-02T09:03:46
+// crawler 결과 자동 통합 — 2027-01-02T11:32:26
 // 총 54113개 (본업 매칭 + 1년 이내)
 window.TRENDING_VIDEOS = [
  {
@@ -864724,4 +864724,4 @@ window.TRENDING_VIDEOS = [
   "tiktokUser": "ashley.goel"
  }
 ];
-window.TRENDING_LAST_UPDATE = "2027-01-02T09:03:46";
+window.TRENDING_LAST_UPDATE = "2027-01-02T11:32:26";
